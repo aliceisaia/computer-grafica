@@ -14,9 +14,22 @@
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
   --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
+  /* CARD & CONTROLLI (TEMA CHIARO) */
+  --card-bg: #fafafa;
+  --card-bg-selected: #f0e6ff;
+  --card-border: var(--border);
+  --card-border-selected: var(--accent);
+  --btn-bg: #f0f0f0;
+  --btn-border: var(--border);
+  --btn-text: var(--text-h);
+  --muted: var(--text);
+
+  font: 18px/1.7 var(--sans);
+  letter-spacing: 0.2px;
   color-scheme: light dark;
   color: var(--text);
   background: var(--bg);
@@ -43,6 +56,15 @@
     --social-bg: rgba(47, 48, 58, 0.5);
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+    /* CARD & CONTROLLI (TEMA SCURO) */
+    --card-bg: #1f2028;
+    --card-bg-selected: #2a2140;
+    --card-border: var(--border);
+    --card-border-selected: var(--accent);
+    --btn-bg: #2a2b33;
+    --btn-border: var(--border);
+    --btn-text: var(--text-h);
+    --muted: var(--text);
   }
 
   #social .button-icon {
@@ -93,6 +115,7 @@ h2 {
 }
 p {
   margin: 0;
+  line-height: 1.6;
 }
 
 code,
@@ -108,4 +131,27 @@ code {
   line-height: 135%;
   padding: 4px 8px;
   background: var(--code-bg);
+}
+
+/* Allinea a sinistra i testi lunghi per migliorare la lettura */
+.recipe p,
+.recipe li,
+.recipe__meta {
+  text-align: left;
+}
+
+/* Centra solo i titoli delle ricette */
+.recipe h1, 
+.recipe h2 {
+  text-align: left; /* o center se preferisci i titoli centrati */
+}
+
+li {
+  margin-bottom: 24px; /* Spazio sotto ogni elemento della lista */
+  line-height: 1.6;
+}
+
+ol, ul {
+  text-align: left; /* Allinea i testi delle liste a sinistra, anche se il resto è centrato */
+  padding-left: 24px;
 }

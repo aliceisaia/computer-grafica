@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { recipes } from "./recipes";
+import { Link } from "react-router";
 
 // Estraiamo gli ID univoci e li ordiniamo
 const ids = [
@@ -156,8 +157,34 @@ function Ingredienti() {
           {matchingRecipes.length > 0 ? (
             <ul style={{ listStyle: "none", padding: 0 }}>
               {matchingRecipes.map((recipe) => (
-                <li key={recipe.id} style={{ backgroundColor: "#222", padding: "15px", borderRadius: "6px", marginBottom: "10px", fontSize: "1.1rem", border: "1px solid #333" }}>
-                  <strong style={{ color: "#fff" }}>{recipe.title}</strong> <span style={{ color: "#888" }}>({recipe.film})</span>
+                <li key={recipe.id} style={{ marginBottom: "10px" }}>
+                  {/* QUI ABBIAMO AVVOLTO TUTTO CON IL LINK */}
+                  <Link 
+                    to={`/ricette/${recipe.slug}`}
+                    style={{ 
+                      display: "block",
+                      backgroundColor: "#222", 
+                      padding: "15px", 
+                      borderRadius: "6px", 
+                      fontSize: "1.1rem", 
+                      border: "1px solid #333",
+                      textDecoration: "none",
+                      color: "inherit",
+                      transition: "border-color 0.2s, background-color 0.2s"
+                    }}
+                    // Piccolo trucco per l'effetto hover
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.borderColor = "#888";
+                      e.currentTarget.style.backgroundColor = "#2a2a2a";
+                    }}
+                    onMouseLeave={(e) => {
+                      e.currentTarget.style.borderColor = "#333";
+                      e.currentTarget.style.backgroundColor = "#222";
+                    }}
+                  >
+                    <strong style={{ color: "#fff" }}>{recipe.title}</strong>{" "}
+                    <span style={{ color: "#888" }}>({recipe.film})</span>
+                  </Link>
                 </li>
               ))}
             </ul>
