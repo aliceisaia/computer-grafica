@@ -1,3 +1,24 @@
+@font-face {
+  font-family: "Wicked Mouse";
+  src: url("/fonts/WickedMouse.otf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Waltograph UI";
+  src: url("/fonts/WaltographUI.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "BodoniXT";
+  src: url("/fonts/BodoniXT.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mignone";
+  src: url("/fonts/Mignone.ttf") format("truetype");
+  font-display: swap;
+}
+
 /* Design token: i componenti usano solo var(--...), mai valori "grezzi" */
 :root {
   --color-bg: #f8f1d3;
