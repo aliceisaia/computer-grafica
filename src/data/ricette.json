@@ -30,7 +30,7 @@
           "unit": "pz"
         },
         {
-          "id": "uovo",
+          "id": "uova",
           "name": "Uovo",
           "quantity": 1,
           "unit": "pz"
@@ -350,7 +350,7 @@
           "unit": "g"
         },
         {
-          "id": "uovo",
+          "id": "uova",
           "name": "Uovo",
           "quantity": 2,
           "unit": "pz"
@@ -806,7 +806,7 @@
           "unit": "q.b"
         },
         {
-          "id": "uovo",
+          "id": "uova",
           "name": "Uovo",
           "quantity": 1,
           "unit": "pz"
@@ -1332,7 +1332,7 @@
     "numberPeople": 2,
     "image": "images/spaghetti-con-polpette.jpg",
     "ingredients": [
-      { "id": "spaghetti", "name": "Spaghetti", "quantity": 160, "unit": "g" },
+      { "id": "pasta", "name": "Spaghetti", "quantity": 160, "unit": "g" },
       { "id": "macinato-di-maiale", "name": "Macinato di maiale", "quantity": 300, "unit": "g" },
       { "id": "uova", "name": "Uova", "quantity": 1, "unit": "pz" },
       { "id": "pangrattato", "name": "Pangrattato", "quantity": 35, "unit": "g" },
