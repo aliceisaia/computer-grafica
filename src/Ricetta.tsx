@@ -46,6 +46,10 @@ function Ricetta() {
       className="recipe-page"
       style={{
         backgroundImage: recipe.sfondo ? `url("/${recipe.sfondo}")` : undefined,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundAttachment: "fixed",
+        backgroundColor: "rgba(0, 0, 0, 0.4)",
       }}
     >
       <div className="page recipe">
