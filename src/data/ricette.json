@@ -320,6 +320,7 @@
         "dolce",
         "fruttato"
       ],
+      "sfondo": "sfondi/ribelle_sfondo.jpg",
       "totalTimeMinutes": 150,
       "numberPeople": 6,
       "image": "images/panini-dolci-glassati.jpg",
