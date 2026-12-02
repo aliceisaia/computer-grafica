@@ -37,13 +37,15 @@ function Ingredienti() {
     formatName(id).toLowerCase().includes(searchTerm.toLowerCase())
   );
 
-  // Logica per trovare le ricette che contengono TUTTI gli ingredienti scelti
-  const matchingRecipes = selectedIds.length > 0 
-    ? recipes.filter((recipe) => {
-        const recipeIngredientIds = recipe.ingredients.map((i) => i.id);
-        return selectedIds.every((selectedId) => recipeIngredientIds.includes(selectedId));
-      })
-    : [];
+  // Mostra le ricette che contengono almeno uno degli ingredienti selezionati.
+  const matchingRecipes = recipes
+    .map((recipe) => ({
+      recipe,
+      matchedIds: recipe.ingredients
+        .map((ingredient) => ingredient.id)
+        .filter((id) => selectedIds.includes(id)),
+    }))
+    .filter(({ matchedIds }) => matchedIds.length > 0);
 
   return (
     <div className="page" style={{ paddingBottom: "50px" }}>
@@ -64,7 +66,7 @@ function Ingredienti() {
                 {formatName(id)}
                 <button 
                   onClick={() => removeIngredient(id)}
-                  style={{ background: "none", border: "none", color: "#d32f2f", cursor: "pointer", fontSize: "1.1rem", padding: 0, display: "flex" }}
+                  style={{ background: "none", border: "none", color: "#8c8c8c", cursor: "pointer", fontSize: "1.1rem", padding: 0, display: "flex" }}
                 >
                   ✕
                 </button>
@@ -152,45 +154,57 @@ function Ingredienti() {
       {/* SEZIONE RISULTATI */}
       {selectedIds.length > 0 && (
         <div style={{ borderTop: "1px solid #444", paddingTop: "20px" }}>
-          <h2>Ricette che puoi preparare:</h2>
-          
+          <h2>Ricette compatibili ({matchingRecipes.length}):</h2>
+
           {matchingRecipes.length > 0 ? (
-            <ul style={{ listStyle: "none", padding: 0 }}>
-              {matchingRecipes.map((recipe) => (
-                <li key={recipe.id} style={{ marginBottom: "10px" }}>
-                  {/* QUI ABBIAMO AVVOLTO TUTTO CON IL LINK */}
-                  <Link 
-                    to={`/ricette/${recipe.slug}`}
-                    style={{ 
-                      display: "block",
-                      backgroundColor: "#222", 
-                      padding: "15px", 
-                      borderRadius: "6px", 
-                      fontSize: "1.1rem", 
-                      border: "1px solid #333",
-                      textDecoration: "none",
-                      color: "inherit",
-                      transition: "border-color 0.2s, background-color 0.2s"
-                    }}
-                    // Piccolo trucco per l'effetto hover
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.borderColor = "#888";
-                      e.currentTarget.style.backgroundColor = "#2a2a2a";
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.borderColor = "#333";
-                      e.currentTarget.style.backgroundColor = "#222";
-                    }}
-                  >
-                    <strong style={{ color: "#fff" }}>{recipe.title}</strong>{" "}
-                    <span style={{ color: "#888" }}>({recipe.film})</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            [3, 2, 1].map((count) => {
+              const group = matchingRecipes.filter(
+                ({ matchedIds }) => matchedIds.length === count,
+              );
+              if (group.length === 0) return null;
+
+              return (
+                <div key={count} style={{ marginBottom: "28px" }}>
+                  <h3 style={{ color: "#6b70ce", fontSize: "1.15rem", marginBottom: "12px" }}>
+                    {count === 1
+                      ? "Contengono 1 ingrediente selezionato"
+                      : `Contengono ${count} ingredienti selezionati`} ({group.length})
+                  </h3>
+                  <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+                    {group.map(({ recipe, matchedIds }) => (
+                      <li
+                        key={recipe.id}
+                        style={{
+                          backgroundColor: "#222",
+                          padding: "15px",
+                          borderRadius: "6px",
+                          marginBottom: "10px",
+                          border: "1px solid #333",
+                        }}
+                      >
+                        <div style={{ fontSize: "1.1rem", marginBottom: "6px" }}>
+                          <Link to={`/ricette/${recipe.slug}`}>
+                            <strong style={{ color: "rgb(255, 255, 255)" }}>
+                              {recipe.title}
+                            </strong>
+                          </Link>{" "}
+                          <span style={{ color: "#888" }}>({recipe.film})</span>
+                        </div>
+                        <div style={{ fontSize: "0.92rem", color: "#bbb" }}>
+                          Ingredienti presenti:{" "}
+                          <strong style={{ color: "#fff" }}>
+                            {matchedIds.map(formatName).join(", ")}
+                          </strong>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })
           ) : (
             <p style={{ color: "#ff6b6b", backgroundColor: "rgba(255, 107, 107, 0.1)", padding: "15px", borderRadius: "8px", border: "1px solid #ff6b6b" }}>
-              Nessuna ricetta trovata con questa combinazione. Prova a togliere un ingrediente!
+              Nessuna ricetta trovata con questi ingredienti.
             </p>
           )}
         </div>

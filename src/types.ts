@@ -27,6 +27,7 @@ export type Recipe = {
   totalTimeMinutes: number;
   numberPeople: number;
   image: string;
+  sfondo?: string;
   ingredients: Ingredient[];
   steps: Step[];
 };

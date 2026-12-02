@@ -12,6 +12,7 @@
       "taste": [
         "salato"
       ],
+      "sfondo": "sfondi/sfondo_spongebob.jpg",
       "totalTimeMinutes": 20,
       "numberPeople": 1,
       "image": "images/krabby-patty.jpg",
@@ -160,6 +161,7 @@
         "salato",
         "aromatico"
       ],
+      "sfondo": "sfondi/ratatuille_sfondo.jpg",
       "totalTimeMinutes": 60,
       "numberPeople": 3,
       "image": "images/ratatouille.jpg",
@@ -487,6 +489,7 @@
       "taste": [
         "salato"
       ],
+      "sfondo": "sfondi/luca_sfondo.jpg",
       "totalTimeMinutes": 40,
       "numberPeople": 4,
       "image": "images/trenette-al-pesto.jpg",

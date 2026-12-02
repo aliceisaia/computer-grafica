@@ -35,3 +35,10 @@
 .recipe__meta {
   color: var(--color-muted);
 }
+.recipe-page {
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
