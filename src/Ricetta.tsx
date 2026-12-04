@@ -57,7 +57,20 @@ function Ricetta() {
         </p>
 
         <div className="recipe__top">
+          {recipe.video ? (
+          <video
+            src={`/${recipe.video}`}
+            poster={`/${recipe.image}`}
+            width={480}
+            height={320}
+            autoPlay
+            muted
+            loop
+            playsInline
+          />
+        ) : (
           <img src={`/${recipe.image}`} alt={recipe.title} width={480} height={320} />
+        )}
           <div>
             <h1>{recipe.title}</h1>
             <p className="recipe__meta">

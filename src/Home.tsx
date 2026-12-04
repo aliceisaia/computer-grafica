@@ -139,9 +139,7 @@ function FilterPanel({ filters, onChange }: FilterPanelProps) {
         </div>
       </fieldset>
 
-      <button type="button" className="filters__reset" onClick={() => onChange(noFilters)}>
-        Azzera filtri
-      </button>
+
     </aside>
   );
 }
