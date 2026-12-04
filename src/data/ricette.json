@@ -12,7 +12,7 @@
       "taste": [
         "salato"
       ],
-      "coloreSfondo": "#FFD400",
+      "coloreSfondo": "#FFF7A8",
       "totalTimeMinutes": 20,
       "numberPeople": 1,
       "image": "images/krabby-patty.jpg",
@@ -783,7 +783,7 @@
       "studio": "disney",
       "slug": "biscotti-cookies",
       "title": "Biscotti cookies",
-      "description": "La vera magia di Rapunzel.",
+      "description": "Così buoni che persino Pascal rischierebbe di farsi scoprire pur di rubarne uno!",
       "category": "dolce",
       "difficulty": "facile",
       "taste": [
@@ -1324,7 +1324,7 @@
     "studio": "disney",
     "slug": "spaghetti-con-le-polpette",
     "title": "Spaghetti con le polpette",
-    "description": "Se vuoi baciare il tuo cane (dice matteo)",
+    "description": "Niente ristorante da Tony, oggi gli spaghetti migliori della città li cucini tu!",
     "category": "primi",
     "difficulty": "facile",
     "taste": ["salato"],
