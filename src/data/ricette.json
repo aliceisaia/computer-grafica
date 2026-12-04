@@ -12,7 +12,7 @@
       "taste": [
         "salato"
       ],
-      "sfondo": "sfondi/sfondo_spongebob.jpg",
+      "coloreSfondo": "#FFD400",
       "totalTimeMinutes": 20,
       "numberPeople": 1,
       "image": "images/krabby-patty.jpg",
