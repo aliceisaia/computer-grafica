@@ -1286,6 +1286,7 @@
      "totalTimeMinutes": 15,
      "numberPeople": 2,
      "image": "images/cremadicrema.jpg",
+     "video" : "video/cremadicrema.mp4",
      "ingredients": [
        { "id": "latte", "name": "Latte intero", "quantity": 250, "unit": "g" },
        { "id": "panna", "name": "Panna fresca", "quantity": 250, "unit": "g" },
