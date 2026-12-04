@@ -1335,7 +1335,7 @@
     "totalTimeMinutes": 50,
     "numberPeople": 2,
     "image": "images/spaghetti-con-polpette.jpg",
-    "video": "spaghetti_con_polpette.mp4",
+    "video": "video/spaghetti_con_polpette.mp4",
     "ingredients": [
       { "id": "pasta", "name": "Spaghetti", "quantity": 160, "unit": "g" },
       { "id": "macinato-di-maiale", "name": "Macinato di maiale", "quantity": 300, "unit": "g" },
