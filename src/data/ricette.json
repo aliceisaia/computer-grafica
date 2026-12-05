@@ -326,6 +326,7 @@
       "totalTimeMinutes": 150,
       "numberPeople": 6,
       "image": "images/panini-dolci-glassati.jpg",
+      "video": "video/panini_dolci_glassati.mp4",
       "ingredients": [
         {
           "id": "farina-00",
@@ -496,6 +497,7 @@
       "totalTimeMinutes": 40,
       "numberPeople": 4,
       "image": "images/trenette-al-pesto.jpg",
+      "video":"video/trenette_al_pesto.mp4",
       "ingredients": [
         {
           "id": "pasta",
@@ -661,6 +663,7 @@
       "totalTimeMinutes": 90,
       "numberPeople": 4,
       "image": "images/mela-avvelenata.jpg",
+      "video" :"video/mela_avvelenata.mp4",
       "ingredients": [
         {
           "id": "mela",
@@ -794,6 +797,7 @@
       "totalTimeMinutes": 40,
       "numberPeople": 4,
       "image": "images/biscotti-cookies.jpg",
+      "video":"video/biscotti_cookies.mp4",
       "ingredients": [
         {
           "id": "farina-00",
@@ -1197,6 +1201,7 @@
      "totalTimeMinutes": 120,
      "numberPeople": 8,
      "image": "images/tortafate.jpg",
+     "video":"video/tortafate.mp4",
      "ingredients": [
        { "id": "farina-00", "name": "Farina 00", "quantity": 180, "unit": "g" },
        { "id": "zucchero", "name": "Zucchero", "quantity": 180, "unit": "g" },
