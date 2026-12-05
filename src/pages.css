@@ -46,3 +46,13 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+
+.recipe-page {
+  --text: #3d3a45;
+  --text-h: #08060d;
+  --border: #c9c6cf;
+  --bg: #ffffff;
+  --color-text: #1f1b16;
+  --color-muted: #686b57;
+  color: var(--text);
+}
