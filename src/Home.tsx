@@ -73,9 +73,10 @@ function StudioRow({ id, label, items }: { id: string; label: string; items: Rec
 type FilterPanelProps = {
   filters: Filters;
   onChange: (filters: Filters) => void;
+  activeCount: number
 };
 
-function FilterPanel({ filters, onChange }: FilterPanelProps) {
+function FilterPanel({ filters, onChange, activeCount }: FilterPanelProps) {
   const toggleTaste = (taste: string) =>
     onChange({
       ...filters,
@@ -138,7 +139,17 @@ function FilterPanel({ filters, onChange }: FilterPanelProps) {
           ))}
         </div>
       </fieldset>
-
+      {activeCount > 0 && (
+        <div className="filters__reset-button">
+          <button
+            type="button"
+            className="filters__reset"
+            onClick={() => onChange(noFilters)}
+          >
+            Azzera filtri
+          </button>
+        </div>
+      )}
 
     </aside>
   );
@@ -202,7 +213,7 @@ function Home() {
           })}
         </div>
 
-        {panelOpen && <FilterPanel filters={filters} onChange={setFilters} />}
+        {panelOpen && <FilterPanel filters={filters} onChange={setFilters} activeCount = {activeCount} />}
       </div>
     </div>
   );

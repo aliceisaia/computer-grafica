@@ -208,6 +208,18 @@ input[type="search"] {
   text-transform: capitalize;
 }
 
+/* ---------- Bottone "Azzera filtri" ---------- */
+.filters__reset-button {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: var(--space-4);
+}
+
+.filters__reset {
+  border-color: #812623;
+  background: #e9a5a2;     
+}
+
 /* ---------- Intestazione compatta (pagine diverse dalla home) ---------- */
 .site-header--compact {
   display: flex;
